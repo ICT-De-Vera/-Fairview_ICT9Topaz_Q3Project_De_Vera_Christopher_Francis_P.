@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans&display=swap" rel="stylesheet">
+    <title>ICT Project(insert brand name here if you want)</title>
+<style>
+body {
+    background-image: url('Placeholder');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#logo {
+    width: 60px;
+    height: 60px;
+}
+
+#Shiro {
+    color: antiquewhite;
+}
+
+.navbar-underline {
+    height: 15px;
+    width: 100%;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.415);
+    top: 55px;
+}
+
+#FareMatrix {
+    margin-top: 1500px;
+}
+#FareMatrix select.form-control {
+    max-width: 28rem;
+    margin: 0 auto;
+}
+#FareMatrix label.form-label {
+    display: block;
+    text-align: center;
+}
+#FMH {
+    margin-top: 200px;
+}
+#LH {
+    width: 300px;
+    height: 300px;
+}
+</style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-black bg-dark shadow py-1 fixed-top">
+    <div class="container-fluid" id="Shiro">
+        <!--Put the Logo image here-->
+        <a class="navbar-brand" href="#">
+            <img src="replace this with the logo image"
+                 alt="Farelg"
+                 class="rounded-circle"
+                 id="logo">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mynavbar">
+            <ul class="navbar-nav me-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="#FMH" style="color: #fff;">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#FareMatrix" style="color: #fff;">Fare Matrix</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="schedule.html" style="color: #fff;">Schedule</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="help.html" style="color: #fff;">Help</a>
+                </li>
+            </ul>
+
+            <form class="d-flex">
+                <button class="btn btn-outline-primary" type="button"
+                        onclick="window.location.href='page2.html'">Create Account</button>
+            </form>
+        </div>
+    </div>
+</nav>
+
+<div class="navbar-underline fixed-top"></div>
+
+<section id="FMH">
+<br><br><br><br><br><br><br><br>
+    <div class="d-flex justify-content-center">
+        <div class="card bg-dark text-light" style="width: 46rem; opacity: 0.95;">
+            <div class="card-body">
+                <h5 class="card-title text-center mb-3">Welcome to <!--insert title here--> Fare Guide! 🚕🏍️</h5>
+                <img src="replace this with the logo image"
+                     alt="Farelg"
+                     class="rounded-circle"
+                     id="LH">
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="FareMatrix">
+    <div class="d-flex justify-content-center">
+        <div class="card bg-dark text-light" style="width: 46rem; opacity: 0.95;">
+            <div class="card-body">
+                <h5 class="card-title text-center mb-3">Fare matrix / Fare calculator</h5>
+
+                <div class="row g-3">
+                    <div class="col-md-4 d-flex align-items-center justify-content-center">
+                        <img src="MAP.png" id="map" alt="MRT-3 line map" class="img-fluid rounded" style="max-height: 300px;">
+                    </div>
+
+                    <div class="col-md-8">
+    <div class="mb-3">
+        <label for="pickup" class="form-label">Place for pick up</label>
+        <select class="form-control" id="pickup">
+            <option value="north" data-km="0.0">North Avenue</option>
+            <option value="quezon" data-km="1.2">Quezon Avenue</option>
+            <option value="kamuning" data-km="2.4">Kamuning</option>
+            <option value="cubao" data-km="3.6">Araneta Center-Cubao</option>
+            <option value="santolan" data-km="4.8">Santolan-Annapolis</option>
+            <option value="ortigas" data-km="6.0">Ortigas</option>
+            <option value="shaw" data-km="7.2">Shaw Boulevard</option>
+            <option value="boni" data-km="8.4">Boni</option>
+            <option value="guadalupe" data-km="9.6">Guadalupe</option>
+            <option value="buendia" data-km="10.8">Buendia</option>
+            <option value="ayala" data-km="12.0">Ayala</option>
+            <option value="magallanes" data-km="13.3">Magallanes</option>
+            <option value="taft" data-km="14.6">Taft</option>
+        </select>
+    </div>
+
+    <div class="mb-3">
+        <label for="dropoff" class="form-label">Place for drop off</label>
+        <select class="form-control" id="dropoff">
+            <option value="north" data-km="0.0">North Avenue</option>
+            <option value="quezon" data-km="1.2">Quezon Avenue</option>
+            <option value="kamuning" data-km="2.4">Kamuning</option>
+            <option value="cubao" data-km="3.6">Araneta Center-Cubao</option>
+            <option value="santolan" data-km="4.8">Santolan-Annapolis</option>
+            <option value="ortigas" data-km="6.0">Ortigas</option>
+            <option value="shaw" data-km="7.2">Shaw Boulevard</option>
+            <option value="boni" data-km="8.4">Boni</option>
+            <option value="guadalupe" data-km="9.6">Guadalupe</option>
+            <option value="buendia" data-km="10.8">Buendia</option>
+            <option value="ayala" data-km="12.0">Ayala</option>
+            <option value="magallanes" data-km="13.3">Magallanes</option>
+            <option value="taft" data-km="14.6">Taft</option>
+        </select>
+    </div>
+</div>
+
+<div class="mb-3 form-check">
+  <input type="checkbox" class="form-check-input" id="disc">
+  <label class="form-check-label text-light" for="disc">Senior / PWD Discount (20%)</label>
+</div>
+
+<button type="button" class="btn btn-light d-block mx-auto mt-3"
+        onclick="handleFare()">Calculate the fare</button>
+<div style="margin-top: 20px; text-align: center; color: white;">
+  <p id="DisplayAns"></p>
+
+
+
+                        <div style="margin-top: 20px; text-align: center; color: white;">
+                            <p id="DisplayAns"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<br><br><br><br><br><br><br><br>
+
+<script>
+let basefare = 50;        // minimum fare which also includes first 2 km
+let perKMrate = 15;       // cost per kilometer beyond 2 km
+let baseKM = 2;           // distance included in the base fare
+
+function calculateFare() {
+    const pickupKm = Number(document.getElementById("pickup").selectedOptions[0].dataset.km);
+    const dropoffKm = Number(document.getElementById("dropoff").selectedOptions[0].dataset.km);
+    let distance = Math.max(Math.abs(dropoffKm - pickupKm), 0);
+    let extraKM = Math.max(distance - baseKM, 0);
+    let fare = 0;
+    if (distance === 0) {
+
+        fare = 0;
+    } else {
+        fare = basefare + extraKM * perKMrate;
+        const discount = document.getElementById("disc").checked;
+        fare = fare * (1 - 0.2 * discount);
+    }
+    document.getElementById("DisplayAns").innerHTML = "₱ " + fare.toFixed(2);
+    document.getElementById("disc").addEventListener("change", calculateFare);
+}
+function handleFare() {
+  if (document.getElementById("disc").checked) {
+    Discounted();
+  } else {
+    calculateRide();
+  }
+}
+function calculateRide() {
+    document.getElementById("disc").checked = false;
+    calculateFare();
+}
+function Discounted() {
+    document.getElementById("disc").checked = true;
+    calculateFare();
+}
+
+</script>
+
+</body>
+</html>
+
